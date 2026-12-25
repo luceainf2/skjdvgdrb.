@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Совиная почта Хогвартса — 2027</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <div class="magic-dust" id="magicDust"></div>
+
+    <!-- СТАРТОВЫЙ ЭКРАН С БОЛЬШОЙ СОВОЙ (БЕЗ ИЗМЕНЕНИЙ) -->
+    <section class="owl-intro" id="owlIntro">
+        <p class="intro-hint">✦ Вам доставлена срочная совиная почта из Хогвартса ✦</p>
+
+        <div class="owl-stage" id="owlTrigger" onclick="deliverLetter(event)" title="Нажми, чтобы открыть письмо">
+            <svg class="owl-svg" viewBox="0 0 320 310" xmlns="http://w3.org">
+                <circle cx="160" cy="135" r="110" fill="rgba(212, 175, 55, 0.12)" />
+                <path class="wing-left" d="M115 115 C45 85, 10 135, 25 205 C55 190, 85 175, 112 165 Z" fill="#e8edf5" stroke="#b8c4d9" stroke-width="2"/>
+                <path class="wing-left" d="M35 160 Q65 150 95 145 M30 180 Q65 168 100 158" stroke="#9aa8c2" stroke-width="2" fill="none"/>
+                <path class="wing-right" d="M205 115 C275 85, 310 135, 295 205 C265 190, 235 175, 208 165 Z" fill="#e8edf5" stroke="#b8c4d9" stroke-width="2"/>
+                <path class="wing-right" d="M285 160 Q255 150 225 145 M290 180 Q255 168 220 158" stroke="#9aa8c2" stroke-width="2" fill="none"/>
+                <path d="M135 215 L125 255 L160 245 L195 255 L185 215 Z" fill="#d5deed"/>
+                <ellipse cx="160" cy="155" rx="58" ry="72" fill="#f7f9fc" stroke="#c5d0e3" stroke-width="2.5"/>
+                <path d="M135 140 Q145 148 155 140 M165 140 Q175 148 185 140 M128 162 Q140 170 152 162 M168 162 Q180 170 192 162 M142 182 Q160 192 178 182" stroke="#9eaec7" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+                <circle cx="160" cy="82" r="46" fill="#ffffff" stroke="#c5d0e3" stroke-width="2.5"/>
+                <path d="M122 80 Q140 60 160 76 Q180 60 198 80 Q192 112 160 112 Q128 112 122 80 Z" fill="#f0f4fa" stroke="#d0daeb" stroke-width="1.5"/>
+                <circle cx="142" cy="82" r="12" fill="#ffae00" stroke="#3b230a" stroke-width="2"/>
+                <circle cx="142" cy="82" r="6" fill="#140c04"/>
+                <circle cx="139" cy="79" r="2.5" fill="#ffffff"/>
+                <circle cx="178" cy="82" r="12" fill="#ffae00" stroke="#3b230a" stroke-width="2"/>
+                <circle cx="178" cy="82" r="6" fill="#140c04"/>
+                <circle cx="175" cy="79" r="2.5" fill="#ffffff"/>
+                <polygon points="154,91 166,91 160,104" fill="#3b3632"/>
+                <path d="M132 212 Q128 225 136 226 M140 213 Q138 226 145 226" stroke="#4a423b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                <path d="M188 212 Q192 225 184 226 M180 213 Q182 226 175 226" stroke="#4a423b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            </svg>
+
+            <div class="held-envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-wax">H</div>
+                <span class="envelope-label">Нажми, чтобы распечатать письмо</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <main class="main-content hidden-stage" id="mainContent">
+        <!-- ПИСЬМО (БЕЗ ИЗМЕНЕНИЙ) -->
+        <section class="envelope-wrapper">
+            <div class="letter open" id="hogwartsLetter">
+                <div class="parchment-noise"></div>
+                <div class="letter-inner-border">
+                    <div class="crest">
+                        <span class="crest-stars">✦ ✧ ✦</span>
+                        <div class="crest-emblem">H</div>
+                        <span class="crest-motto">Draco Dormiens Nunquam Titillandus</span>
+                    </div>
+
+                    <h2>ШКОЛА ЧАРОДЕЙСТВА И ВОЛШЕБСТВА<br>«ХОГВАРТС»</h2>
+                    <div class="divider"><span>❖</span></div>
+
+                    <p class="salutation">Дорогой друг!</p>
+                    
+                    <p class="drop-cap">Совиная почта сквозь зимнюю вьюгу спешит поздравить тебя с наступающим <strong>2027 годом</strong>! Пусть в новом году твоя волшебная палочка никогда не даёт осечек, в котле всегда варится только зелье удачи, а Дементоры плохого настроения обходят твой дом стороной.</p>
+                    
+                    <p>Желаем, чтобы каждый день 2027 года был наполнен настоящим волшебством, тёплыми встречами в Большом зале под зачарованным небом и исполнением самых заветных желаний!</p>
+
+                    <div class="letter-footer">
+                        <div class="wax-stamp"><span>H</span></div>
+                        <div class="signature">
+                            Искренне Ваша,<br>
+                            <span class="sign-name">Минерва Макгонагалл</span><br>
+                            <small>Заместитель директора</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="scroll-down-cue">⬇ Прокрути вниз, чтобы открыть таймер, заклинания и мини-игры ⬇</p>
+        </section>
+
+        <!-- ТАЙМЕР ДО 2027 ГОДА -->
+        <section class="reveal-block">
+            <h1>Хогвартс встречает 2027 год!</h1>
+            <p class="subtitle">До отправки Хогвартс-Экспресса в Новый 2027 год осталось:</p>
+            <div class="timer-container">
+                <div class="time-box"><span class="time-val" id="days">00</span><span class="time-label">Дней</span></div>
+                <div class="time-box"><span class="time-val" id="hours">00</span><span class="time-label">Часов</span></div>
+                <div class="time-box"><span class="time-val" id="minutes">00</span><span class="time-label">Минут</span></div>
+                <div class="time-box"><span class="time-val" id="seconds">00</span><span class="time-label">Секунд</span></div>
+            </div>
+        </section>
+
+        <!-- МАГИЯ ФАКУЛЬТЕТОВ И ЗАКЛИНАНИЯ -->
+        <section class="reveal-block controls-section">
+            <h2>Магия факультетов и заклинания</h2>
+            <div class="controls">
+                <button type="button" onclick="toggleLumos(event)">🪄 Люмос / Нокс (Свет)</button>
+                <button type="button" onclick="setHouse(event, '#ae0001', 'Гриффиндор: 2027 год принесёт тебе смелые победы, отвагу и яркие приключения!')">🦁 Гриффиндор</button>
+                <button type="button" onclick="setHouse(event, '#2a623d', 'Слизерин: В 2027 году любая твоя амбициозная цель будет блестяще достигнута!')">🐍 Слизерин</button>
+                <button type="button" onclick="setHouse(event, '#3b5998', 'Когтевран: Новый год откроет тайные знания, вдохновение и гениальные идеи!')">🦅 Когтевран</button>
+                <button type="button" onclick="setHouse(event, '#ecb939', 'Пуффендуй: 2027 год подарит верных друзей, домашний уют и большую удачу!')">🦡 Пуффендуй</button>
+            </div>
+            <div id="house-banner" class="magic-banner">Выбери свой факультет, чтобы узнать пророчество на 2027 год</div>
+        </section>
+
+        <!-- МИНИ-ИГРА №1: 3D ЗОЛОТОЙ СНИТЧ -->
+        <section class="reveal-block game-section">
+            <h2>Мини-игра I: Поймай 3D Золотой Снитч</h2>
+            <p class="game-desc">Поймай крылатый 3D-снитч 5 раз, чтобы принести победу своему факультету!</p>
+            <div class="quidditch-field" id="quidditchField">
+                <div class="score-badge">Поймано: <span id="snitchScore">0</span> / 5</div>
+                
+                <!-- 3D ЗОЛОТОЙ СНИТЧ -->
+                <div class="snitch-3d" id="goldenSnitch" onclick="catchSnitch(event)" title="Поймай меня!">
+                    <div class="snitch-wing left-wing"></div>
+                    <div class="snitch-ball"></div>
+                    <div class="snitch-wing right-wing"></div>
+                </div>
+            </div>
+            <div id="snitch-message" class="magic-banner"></div>
+            <button type="button" id="resetSnitchBtn" class="small-btn hidden-stage" onclick="resetSnitch()">🔄 Выпустить снитч снова</button>
+        </section>
+
+        <!-- МИНИ-ИГРА №2: ЗЕЛЬЕВАРЕНИЕ В КОТЛЕ -->
+        <section class="reveal-block potion-section">
+            <h2>Мини-игра II: Зелье удачи на 2027 год</h2>
+            <p class="game-desc">Свари «Феликс Фелицис»! Добавь ингредиенты в правильном порядке:<br><strong>1. Перо феникса → 2. Лунный камень → 3. Звёздная пыль</strong></p>
+            
+            <div class="cauldron-stage">
+                <div class="cauldron-body" id="cauldron">
+                    <div class="cauldron-liquid" id="cauldronLiquid"></div>
+                    <div class="cauldron-rim"></div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button type="button" onclick="addIngredient(event, 'moon', '🌙 Лунный камень')">🌙 Лунный камень</button>
+                <button type="button" onclick="addIngredient(event, 'phoenix', '🪶 Перо феникса')">🪶 Перо феникса</button>
+                <button type="button" onclick="addIngredient(event, 'star', '✨ Звёздная пыль')">✨ Звёздная пыль</button>
+            </div>
+            <div id="potion-message" class="magic-banner">Котёл пуст. Начни с первого ингредиента!</div>
+        </section>
+
+        <!-- ВОЛШЕБНЫЕ ПОДАРКИ И РАЗНЫЕ ПОЖЕЛАНИЯ -->
+        <section class="reveal-block gifts-section">
+            <h2>Заколдованные сундуки с пожеланиями</h2>
+            <p class="gifts-title">Нажми на любой сундук — каждый раз внутри рождается новое предсказание на 2027 год!</p>
+            <div class="gifts-grid">
+                <div class="gift-box" onclick="openRandomWish(event, this)">🎁<span>Сундук I</span></div>
+                <div class="gift-box" onclick="openRandomWish(event, this)">🎁<span>Сундук II</span></div>
+                <div class="gift-box" onclick="openRandomWish(event, this)">🎁<span>Сундук III</span></div>
+            </div>
+            <div id="message-banner" class="magic-banner"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
